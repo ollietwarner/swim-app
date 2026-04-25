@@ -1,0 +1,177 @@
+.race-page {
+  min-height: 100vh;
+  padding: 24px 22px 110px;
+  background:
+    radial-gradient(circle at top left, rgba(255, 75, 132, 0.22), transparent 34%),
+    radial-gradient(circle at top right, rgba(68, 207, 255, 0.22), transparent 34%),
+    linear-gradient(180deg, #07111f 0%, #02060c 100%);
+  color: #f2fbff;
+}
+
+.race-kicker {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #79e8ff;
+  font-weight: 900;
+}
+
+.race-title {
+  margin: 7px 0 5px;
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 950;
+  letter-spacing: -0.04em;
+}
+
+.race-subtitle {
+  margin: 0 0 20px;
+  color: #b4d9ee;
+  font-size: 14px;
+}
+
+.race-card {
+  border-radius: 30px;
+  padding: 20px;
+  margin-bottom: 18px;
+  background: linear-gradient(145deg, rgba(31, 49, 76, 0.96), rgba(13, 24, 40, 0.98));
+  border: 1px solid rgba(139, 225, 255, 0.18);
+  box-shadow: 0 24px 54px rgba(0,0,0,0.42);
+}
+
+.race-card-label {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #68d8ff;
+  font-weight: 950;
+}
+
+.race-card-title {
+  margin: 6px 0 18px;
+  font-size: 22px;
+  font-weight: 950;
+}
+
+.race-form {
+  display: grid;
+  gap: 13px;
+}
+
+.race-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  color: #a9c9dc;
+  font-weight: 800;
+}
+
+.race-form input,
+.race-form select {
+  width: 100%;
+  border: 1px solid rgba(140, 220, 255, 0.16);
+  border-radius: 17px;
+  padding: 13px 14px;
+  background: rgba(255,255,255,0.07);
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.race-form option {
+  color: black;
+}
+
+.race-full {
+  grid-column: 1 / -1;
+}
+
+.race-add-button {
+  border: none;
+  border-radius: 18px;
+  padding: 14px;
+  background: linear-gradient(90deg, #34d9ff, #8b5cff);
+  color: white;
+  font-weight: 950;
+  font-size: 15px;
+  box-shadow: 0 0 28px rgba(70, 200, 255, 0.35);
+}
+
+.race-empty {
+  text-align: center;
+  padding: 28px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.045);
+  border: 1px dashed rgba(140,220,255,0.18);
+}
+
+.race-empty h3 {
+  margin: 0 0 6px;
+}
+
+.race-empty p {
+  margin: 0;
+  color: #a9c9dc;
+  font-size: 13px;
+}
+
+.race-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.race-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.055);
+  border: 1px solid rgba(140,220,255,0.1);
+}
+
+.race-row strong {
+  color: white;
+}
+
+.race-row p {
+  margin: 5px 0 0;
+  color: #9fbdd0;
+  font-size: 12px;
+}
+
+.race-row-right {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.race-row-right button {
+  margin-top: 8px;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 10px;
+  background: rgba(255,255,255,0.08);
+  color: #ff9bab;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.race-splits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.race-splits span {
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(104, 216, 255, 0.12);
+  color: #bceeff;
+  font-size: 11px;
+  font-weight: 800;
+}
